@@ -2,7 +2,7 @@
 
 Maquetación en HTML y CSS de la web de GG Esports, un local de gaming con reservas, torneos y comunidad. Parte del diseño de Figma de la PEC 3 (y del trabajo de investigación y wireframe de las PEC 1 y 2).
 
-- Figma de la PEC 3:
+- Figma en la PEC 3
 - Web publicada: https://ggsesports.netlify.app
 
 ## Páginas
